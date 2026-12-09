@@ -14,7 +14,7 @@
 
 #pagebreak()
 
-#include "patterns/nativ-instead-of-naive.typ"
+#include "patterns/native-instead-of-naive.typ"
 #include "patterns/differentiate-interfaces.typ"
 #include "patterns/parallel-context-disclosure.typ"
 #include "patterns/informative-title-orientation.typ"
