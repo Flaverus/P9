@@ -84,6 +84,24 @@
 ]
 #pagebreak()
 
+#align(center + horizon)[
+  #block(width: 72%)[
+    #set align(left)
+    #set par(leading: 0.8em)
+    #text(size: 12pt, style: "italic")[
+      “In a world which is healthy, whole, alive, and self-maintaining, people themselves can be alive and self-creating.”
+    ]
+    #v(0.8em)
+    #align(right)[
+      #text(size: 10pt, fill: luma(90))[
+        — Christopher Alexander, #emph[The Timeless Way of Building] (1979), p. 25
+      ]
+    ]
+  ]
+]
+
+#pagebreak()
+
 // Start Page Numbering after Coverpage (Roman numbering for Table of Contents)
 #set page(numbering: "i")
 #counter(page).update(1)
