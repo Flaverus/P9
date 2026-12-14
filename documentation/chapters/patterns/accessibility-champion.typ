@@ -46,10 +46,13 @@
       ]
     ),
 
+
+
     pattern-section(
       [Examples],
       [
-        TBD
+        Nearly all companies interviewed for this project had some form of *Accessibility Champion*. The more advanced a company was in terms of accessibility, the more often these champions emerged naturally within its teams and the greater their impact on raising awareness and making accessibility an established part of product development. One company stood out in particular, as it employed a blind developer who not only helped spread awareness but also provided valuable feedback based on their own experience using the web with a visual impairment. These champions organized or participated in regular activities such as accessibility bug hunting sessions, held annual awareness talks, and conducted additional code reviews and screen reader tests.
+        #pagebreak()
       ]
     ),
 

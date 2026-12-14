@@ -66,6 +66,21 @@
           caption: [Making use of the ``` <dialog>``` element in combination with the ``` Invoker Commands API``` for a slim and clearly structured modal.],
         ) <native-html-example>
 
+        In @aria-describedby-example, the button's accessible description is extended with the paragraph directly beneath it. This ensures that the additional context is announced by screen readers when the button receives focus, without requiring users to search for the related information themselves. This example demonstrates how ARIA can complement native HTML semantics where additional context is needed, adding value without replacing or overriding the element's existing behaviour. @aria_describedby
+
+        #figure(
+          align(left,
+            ```html
+            <button aria-describedby="trash-desc">Move to trash</button>
+            <p id="trash-desc">
+              Items in the trash will be permanently removed after 30 days.
+            </p>
+            ```
+          ),
+          caption: [Providing screen reader users with additional context \ for a button using ``` aria-describedby```.],
+        ) <aria-describedby-example>
+
+        /*
         In @aria-hidden-example, the decorative icon inside the delete button is removed from the accessibility tree using ``` aria-hidden```. This prevents screen readers from announcing the icon's meaning _"wastebasket"_ before reading the button's actual label, _"Delete item"_. @aria_hidden
 
         #figure(
@@ -85,6 +100,7 @@
           ),
           caption: [Hiding decorative icon content from screen readers using ``` aria-hidden```.],
         ) <aria-hidden-example>
+        */
       ]
     ),
 
