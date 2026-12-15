@@ -46,8 +46,6 @@
       ]
     ),
 
-
-
     pattern-section(
       [Examples],
       [
