@@ -22,12 +22,9 @@
     pattern-section(
       [Forces],
       [
-        - Technologies evolve rapidly, bringing new possibilities and best practices for improving the accessibility of web applications _but_ developers are already overwhelmed by frameworks, features, and changing specifications, causing accessibility updates to be overlooked.
-        - Differences in knowledge and a general lack of accessibility awareness are reflected in the products _but_ making every team member an accessibility specialist is unrealistic, _yet_ leaving accessibility to chance excludes entire user groups.
-        - Designers and developers are often unaware of their individual roles in making a web application accessible _while_ abstract guidelines and compliance checklists can feel disconnected from their daily work and overwhelming.
-        - Accessibility is deprioritized due to the misconception that developing accessible web applications requires significantly more time, while limited budgets are used to justify neglecting accessibility altogether _yet_ postponing accessibility considerations until later stages leads to far more costly remediation.
-        - Teams forget accessibility principles between projects _because_ one-off workshops and external audits quickly lose their impact under the pressure of day-to-day sprint work.
-        - True accessibility experts _are_ scarce and expensive _but_ relying on external specialists is a potential source of bottlenecks and long-term dependency.
+        - Technologies evolve rapidly, bringing new possibilities and best practices for improving web accessibility _but_ developers are already overwhelmed by frameworks, features, and changing specifications, causing accessibility updates to be overlooked.
+        - Differences in accessibility knowledge and awareness, as well as unclear responsibilities among designers and developers, are reflected in the products _but_ making every team member an accessibility specialist is unrealistic, _while_ abstract guidelines, compliance checklists, and one-off workshops often fail to translate into lasting, practical knowledge under the pressure of day-to-day work.
+        - Accessibility is often deprioritized due to the misconception that developing accessible web applications requires significantly more time, _while_ limited budgets and the scarcity and cost of true accessibility experts encourage reliance on external specialists _but_ postponing accessibility considerations leads to more costly remediation and creates potential bottlenecks and long-term dependencies.
       ]
     ),
 
