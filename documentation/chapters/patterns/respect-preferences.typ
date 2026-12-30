@@ -40,7 +40,7 @@
     pattern-section(
       [Examples],
       [
-        @prefers-color-scheme demonstrates how the widely supported ``` prefers-color-scheme``` media feature can be used to change CSS custom properties holding background and text colours. These properties can then be reused throughout the application to maintain consistent styling while respecting the user's preferred colour scheme.
+        @prefers-color-scheme demonstrates how the widely supported ``` prefers-color-scheme``` media feature can be used to change CSS custom properties holding background and text colors. These properties can then be reused throughout the application to maintain consistent styling while respecting the user's preferred color scheme.
 
         #figure(
           align(left,
@@ -61,7 +61,7 @@
           caption: [Changing CSS custom property values depending on the \ user's ``` prefers-color-scheme``` setting.],
         ) <prefers-color-scheme>
 
-        @prefers-reduced-motion provides a simplified example of respecting the user's preference regarding animated content through the ``` prefers-reduced-motion``` media feature. Although the example disables animations, it deliberately does not remove transitions. Reduced motion does not necessarily mean that all transitions should be eliminated, as some carefully controlled transitions can still improve the user experience. For example, a subtle transition when switching colour themes can prevent abrupt visual changes that might otherwise cause discomfort or strain. The key is to avoid unnecessary motion while retaining transitions where they provide a genuine benefit.
+        @prefers-reduced-motion provides a simplified example of respecting the user's preference regarding animated content through the ``` prefers-reduced-motion``` media feature. Although the example disables animations, it deliberately does not remove transitions. Reduced motion does not necessarily mean that all transitions should be eliminated, as some carefully controlled transitions can still improve the user experience. For example, a subtle transition when switching color themes can prevent abrupt visual changes that might otherwise cause discomfort or strain. The key is to avoid unnecessary motion while retaining transitions where they provide a genuine benefit.
 
         #figure(
           align(left,

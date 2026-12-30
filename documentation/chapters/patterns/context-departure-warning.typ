@@ -75,13 +75,7 @@
           The resulting visual representation of the external link can be seen in @external-link-image bellow.
 
           #figure(
-            box(
-              radius: 6pt,
-              clip: true,
-              stroke: 0.5pt + rgb("#cbd5e1"),
-            {
-              image("../../ressources/external-link.png", width: 35%)
-            }),
+            image("../../ressources/external-link.png", width: 35%),
             caption: [The visual representation of the external link example from above that is announced as "Some other article (external)".],
           ) <external-link-image>
 
@@ -107,13 +101,7 @@
           The resulting visual representation of the file download link can be seen in @download-link-image bellow.
 
           #figure(
-            box(
-              radius: 6pt,
-              clip: true,
-              stroke: 0.5pt + rgb("#cbd5e1"),
-            {
-              image("../../ressources/download-link.png", width: 22%)
-            }),
+            image("../../ressources/download-link.png", width: 22%),
             caption: [The visual representation of the download link example from above that is announced as "File name (file download)".],
           ) <download-link-image>
         ]
